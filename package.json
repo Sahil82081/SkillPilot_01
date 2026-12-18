@@ -1,0 +1,14 @@
+{
+  "name": "todo-list-backend",
+  "version": "1.0.0",
+  "description": "Minimal Todo List REST API backend with GET /todos, POST /todos, and DELETE /todos/:id",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
